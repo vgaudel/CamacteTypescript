@@ -103,12 +103,3 @@ minuteur.demarrer();
 // contiendra une fonction fléchée.
 const diviser: (a: number, b: number) => number = (a, b) => a / b;
 console.log(diviser(10, 4)); // 2.5
-
-
-
-reduce(0,(total, jeuItem) => total + jeu.note)
-
-
-total=0;
-
-jeuxTab.forEach((jeu)=>sommeRecursive(total, jeu));
