@@ -1,0 +1,6 @@
+# Ignore build output
+dist/
+
+# Optional: ignore node modules and logs
+node_modules/
+*.log
